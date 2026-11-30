@@ -12,7 +12,7 @@ namespace WindchillCalc
 
             bool kör = true;
 
-            // Huvudloop – kör så länge användaren inte valt att avsluta
+            // Huvudloop | kör så länge användaren inte valt att avsluta
             while (kör)
             {
                 // Skriv ut meny
@@ -84,7 +84,7 @@ namespace WindchillCalc
             Console.WriteLine($"Wind chill-faktorn är {wct.ToString("F1")} grader.");
 
             // Klassificera WCT-värdet med en if-else-kedja
-            // Ordningen är viktig – varje villkor förutsätter att de tidigare var falska
+            // Ordningen är viktig varje villkor förutsätter att de tidigare var falska
             if (wct > -25)
             {
                 Console.WriteLine("Klassificering: Kallt");
